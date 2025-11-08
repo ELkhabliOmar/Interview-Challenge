@@ -13,7 +13,7 @@ INPUT_FILE_PATH = '20210614 Ecommerce sales.xlsb'
 CLEANED_OUTPUT_FILE_PATH = 'donnees_nettoyees_ecommerce.xlsx'
 OUTPUT_FILE_PATH = 'resultats_analyse_ecommerce.xlsx'
 
-# Noms des colonnes (à modifier si nécessaire)
+# Noms des colonnes 
 COL_DESCRIPTION = 'Libellé produit'
 COL_NATURE = 'Nature'
 
