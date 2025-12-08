@@ -1,6 +1,6 @@
 # Projet d'Analyse de Données E-commerce
 
-Ce projet a été réalisé dans le cadre d'un challenge technique pour un entretien. Il met en œuvre un script Python pour nettoyer, enrichir et analyser des données de ventes.
+Ce projet a été réalisé dans le cadre d'un projet académique. Il met en œuvre un script Python pour nettoyer, enrichir et analyser des données de ventes.
 
 Ce projet contient un script Python pour analyser un fichier de ventes d'un site d'e-commerce spécialisé dans l'ameublement.
 
